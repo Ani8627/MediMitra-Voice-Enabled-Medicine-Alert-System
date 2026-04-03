@@ -1,0 +1,194 @@
+{
+    "jadhavsushant3792@gmail.com": {
+        "family_members": {}
+    },
+    "jadhavsushant37922@gmail.com": {
+        "family_members": {
+            "sushant is testing": {
+                "dob": "2026-01-10",
+                "meal_times": {
+                    "breakfast": "15:24",
+                    "lunch": "16:24",
+                    "dinner": "16:25"
+                },
+                "schedules": []
+            }
+        }
+    },
+    "prassan@gmail.com": {
+        "family_members": {}
+    },
+    "testuser@gmail.com": {
+        "family_members": {
+            "Anish Sontakke": {
+                "dob": "2000-12-15",
+                "meal_times": {
+                    "breakfast": "09:43",
+                    "lunch": "13:37",
+                    "dinner": "21:37"
+                },
+                "schedules": [
+                    {
+                        "medicine": "DRUG Z",
+                        "dosage": "500MG",
+                        "times": []
+                    },
+                    {
+                        "medicine": "Crocin",
+                        "dosage": "1 tablet",
+                        "times": [
+                            "09:43",
+                            "13:37",
+                            "16:50"
+                        ]
+                    },
+                    {
+                        "medicine": "Soham Morankar",
+                        "dosage": "1",
+                        "times": [
+                            "09:43",
+                            "16:22",
+                            "16:47"
+                        ]
+                    }
+                ]
+            },
+            "Prasanna ": {
+                "dob": "2000-12-12",
+                "meal_times": {
+                    "breakfast": "09:09",
+                    "lunch": "17:09",
+                    "dinner": "16:12"
+                },
+                "schedules": [
+                    {
+                        "medicine": "Combiflam",
+                        "dosage": "1 tablet",
+                        "times": [
+                            "09:09",
+                            "17:09",
+                            "16:12"
+                        ]
+                    },
+                    {
+                        "medicine": "Dolo",
+                        "dosage": "1 tablet",
+                        "times": [
+                            "09:09",
+                            "16:21",
+                            "16:49"
+                        ]
+                    }
+                ]
+            },
+            "Soham": {
+                "dob": "2000-12-12",
+                "meal_times": {
+                    "breakfast": "09:21",
+                    "lunch": "17:22",
+                    "dinner": "17:50"
+                },
+                "schedules": [
+                    {
+                        "medicine": "Dolo",
+                        "dosage": "1 tablet",
+                        "times": [
+                            "09:21",
+                            "17:22",
+                            "17:50"
+                        ]
+                    }
+                ]
+            },
+            "Varad": {
+                "dob": "2000-12-12",
+                "meal_times": {
+                    "breakfast": "17:28",
+                    "lunch": "17:30",
+                    "dinner": "17:31"
+                },
+                "schedules": [
+                    {
+                        "medicine": "Dolo",
+                        "dosage": "1 tablet",
+                        "times": [
+                            "17:28",
+                            "17:30",
+                            "17:31"
+                        ]
+                    },
+                    {
+                        "medicine": "Para",
+                        "dosage": "1 tablet",
+                        "times": [
+                            "17:28",
+                            "17:30",
+                            "17:33"
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "tester@example.com": {
+        "family_members": {}
+    },
+    "tester@gmail.com": {
+        "family_members": {}
+    },
+    "testervarad@example.com": {
+        "family_members": {}
+    },
+    "test@example.com": {
+        "family_members": {}
+    },
+    "prasannakekare@gmail.com": {
+        "family_members": {}
+    },
+    "xyz@example.com": {
+        "family_members": {
+            "Amogh": {
+                "dob": "2005-05-23",
+                "meal_times": {
+                    "breakfast": "12:50",
+                    "lunch": "12:53",
+                    "dinner": "16:50"
+                },
+                "schedules": [
+                    {
+                        "medicine": "TAB DEMO MEDICINE 1",
+                        "dosage": "1 tablet, Before Food",
+                        "times": [
+                            "12:50",
+                            "16:50"
+                        ]
+                    },
+                    {
+                        "medicine": "CAP DEMO MEDICINE 2",
+                        "dosage": "1 capsule, Before Food",
+                        "times": [
+                            "12:50",
+                            "16:50"
+                        ]
+                    },
+                    {
+                        "medicine": "TAB DEMO MEDICINE 3",
+                        "dosage": "1 tablet, After Food",
+                        "times": [
+                            "12:50",
+                            "16:50"
+                        ]
+                    },
+                    {
+                        "medicine": "TAB DEMO MEDICINE 4",
+                        "dosage": "1 tablet in morning, 1/2 tablet at night, After Food",
+                        "times": [
+                            "12:50",
+                            "16:50"
+                        ]
+                    }
+                ]
+            }
+        }
+    }
+}
