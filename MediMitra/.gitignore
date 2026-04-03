@@ -39,6 +39,8 @@ next-env.d.ts
 .flaskenv*
 !.env.project
 !.env.vault
+.env
+.env.*
 
 
 /__pycache__/
